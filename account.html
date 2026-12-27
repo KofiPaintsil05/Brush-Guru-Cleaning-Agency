@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in or create your Brush Guru customer account.">
+  <title>My Account — Brush Guru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/account.css">
+</head>
+<body class="account-page">
+  <header class="navbar account-navbar" id="navbar">
+    <nav class="nav container">
+      <a href="index.html" class="brand" aria-label="Brush Guru home">
+        <span class="brand-mark">BG</span>
+        <span class="brand-text">Brush <em>Guru</em></span>
+      </a>
+      <a class="btn btn-ghost" href="index.html">Back to website</a>
+    </nav>
+  </header>
+
+  <main class="account-shell container">
+    <section class="account-intro">
+      <span class="eyebrow">Your personal cleaning space</span>
+      <h1>Welcome to a <span class="grad-text">cleaner experience.</span></h1>
+      <p>Manage your cleaning appointments, keep your details up to date, and see your booking history in one place.</p>
+      <div class="account-benefits">
+        <div><span class="benefit-icon">✓</span><span>Keep track of upcoming appointments</span></div>
+        <div><span class="benefit-icon">✓</span><span>Review your previous bookings</span></div>
+        <div><span class="benefit-icon">✓</span><span>Book again without re-entering your details</span></div>
+      </div>
+      <div class="account-art" aria-hidden="true">
+        <div class="art-sparkle sparkle-one">✦</div>
+        <div class="art-sparkle sparkle-two">✧</div>
+        <div class="art-circle">
+          <div class="art-house">
+            <div class="house-roof"></div>
+            <div class="house-body"><span></span><i></i></div>
+          </div>
+          <div class="art-bubble bubble-one">✦</div>
+          <div class="art-bubble bubble-two">✓</div>
+        </div>
+        <span class="art-caption">A fresh space. A fresh start.</span>
+      </div>
+    </section>
+
+    <section class="auth-card" id="authCard" aria-labelledby="authTitle">
+      <div class="auth-tabs" role="tablist" aria-label="Account access">
+        <button class="auth-tab active" id="loginTab" type="button" role="tab" aria-selected="true" aria-controls="loginPanel">Sign In</button>
+        <button class="auth-tab" id="registerTab" type="button" role="tab" aria-selected="false" aria-controls="registerPanel">Create Account</button>
+      </div>
+
+      <div class="auth-panel" id="loginPanel" role="tabpanel" aria-labelledby="loginTab">
+        <span class="eyebrow">Good to see you again</span>
+        <h2 id="authTitle">Sign in to your account</h2>
+        <p class="auth-subtitle">Enter your email and password to continue.</p>
+        <form id="loginForm" novalidate>
+          <label class="account-field">
+            <span>Email address</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label class="account-field">
+            <span>Password</span>
+            <input type="password" name="password" autocomplete="current-password" placeholder="Enter your password" required minlength="8">
+          </label>
+          <p class="form-feedback" id="loginFeedback" role="alert"></p>
+          <button class="btn btn-primary btn-lg account-submit" type="submit">Sign In <span>→</span></button>
+        </form>
+        <p class="auth-switch">New to Brush Guru? <button type="button" data-switch="register">Create an account</button></p>
+      </div>
+
+      <div class="auth-panel" id="registerPanel" role="tabpanel" aria-labelledby="registerTab" hidden>
+        <span class="eyebrow">Join Brush Guru</span>
+        <h2>Create your account</h2>
+        <p class="auth-subtitle">A few details will make future bookings easier.</p>
+        <form id="registerForm" novalidate>
+          <label class="account-field">
+            <span>Full name</span>
+            <input type="text" name="name" autocomplete="name" placeholder="Your full name" required minlength="2">
+          </label>
+          <label class="account-field">
+            <span>Email address</span>
+            <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+          </label>
+          <label class="account-field">
+            <span>Phone number</span>
+            <input type="tel" name="phone" autocomplete="tel" placeholder="+233 ..." required>
+          </label>
+          <label class="account-field">
+            <span>Password</span>
+            <input type="password" name="password" autocomplete="new-password" placeholder="At least 8 characters" required minlength="8">
+          </label>
+          <label class="account-field">
+            <span>Confirm password</span>
+            <input type="password" name="confirmPassword" autocomplete="new-password" placeholder="Enter your password again" required minlength="8">
+          </label>
+          <p class="form-feedback" id="registerFeedback" role="alert"></p>
+          <button class="btn btn-primary btn-lg account-submit" type="submit">Create Account <span>→</span></button>
+        </form>
+        <p class="auth-switch">Already registered? <button type="button" data-switch="login">Sign in</button></p>
+      </div>
+      <p class="privacy-note">Your account will be protected by server-side authentication when the backend is connected.</p>
+    </section>
+
+    <section class="dashboard" id="dashboard" hidden>
+      <div class="dashboard-top">
+        <div>
+          <span class="eyebrow">Customer dashboard</span>
+          <h1>Hello, <span class="grad-text" id="customerName">Customer</span>.</h1>
+          <p>Here is an overview of your cleaning activity.</p>
+        </div>
+        <button class="btn btn-ghost" id="logoutButton" type="button">Sign Out</button>
+      </div>
+      <div class="dashboard-actions">
+        <a class="btn btn-primary" href="index.html#services">Book a Cleaning <span>→</span></a>
+        <a class="btn btn-ghost" href="contact.html">Contact the Team</a>
+      </div>
+      <div class="dashboard-stats">
+        <article class="dashboard-stat"><span class="stat-label">Total bookings</span><strong id="totalBookings">—</strong><small>All your appointments</small></article>
+        <article class="dashboard-stat"><span class="stat-label">Upcoming</span><strong id="upcomingBookings">—</strong><small>Appointments ahead</small></article>
+        <article class="dashboard-stat"><span class="stat-label">Completed</span><strong id="completedBookings">—</strong><small>Services completed</small></article>
+      </div>
+      <section class="dashboard-panel">
+        <div class="panel-heading"><div><span class="eyebrow">Your appointments</span><h2>Booking history</h2></div></div>
+        <div class="booking-table-wrap">
+          <table class="booking-table">
+            <thead><tr><th>Service</th><th>Date</th><th>Time</th><th>Status</th></tr></thead>
+            <tbody id="bookingRows"><tr><td colspan="4" class="empty-bookings">Your bookings will appear here after the backend is connected.</td></tr></tbody>
+          </table>
+        </div>
+        <p class="dashboard-note" id="dashboardFeedback">Your customer dashboard is ready for backend connection.</p>
+      </section>
+      <section class="dashboard-panel profile-panel">
+        <div><span class="eyebrow">Account details</span><h2>Your profile</h2><p id="profileDetails">Your saved contact details will appear here.</p></div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="account-footer"><p>© <span id="year"></span> Brush Guru. All rights reserved.</p></footer>
+  <script src="js/account.js"></script>
+</body>
+</html>

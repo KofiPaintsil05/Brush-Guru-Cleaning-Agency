@@ -1,0 +1,105 @@
+
+.account-page{min-height:100vh;background:linear-gradient(180deg,#f0f9ff 0%,#fff 62%);padding-top:88px}
+.account-navbar{background:rgba(255,255,255,.9);backdrop-filter:blur(14px);box-shadow:0 6px 30px -12px rgba(2,132,199,.14)}
+.account-shell{min-height:calc(100vh - 150px);padding-top:3.5rem;padding-bottom:4rem}
+.account-shell:has(.dashboard:not([hidden])){max-width:1120px}
+.account-intro{max-width:570px;margin:0 auto 2rem;text-align:center}
+.account-intro h1,.dashboard-top h1{font-family:var(--font-head);font-size:clamp(2.1rem,4vw,3.25rem);line-height:1.15;margin:.65rem 0 1rem}
+.account-intro>p,.dashboard-top>div>p{color:var(--ink-mute);font-size:1rem}
+.account-benefits{display:flex;justify-content:center;gap:1rem 1.4rem;flex-wrap:wrap;margin:1.6rem 0;color:var(--ink-soft);font-size:.88rem}
+.account-benefits>div{display:flex;align-items:center;gap:.45rem}
+.benefit-icon{display:grid;place-items:center;width:21px;height:21px;border-radius:50%;background:var(--sky-100);color:var(--sky-700);font-weight:700}
+.account-art{height:155px;position:relative;display:grid;place-items:center;margin:.5rem auto 0;max-width:330px}
+.art-circle{width:126px;height:126px;border-radius:38px;background:var(--grad);position:relative;display:grid;place-items:center;box-shadow:0 22px 55px -20px rgba(2,132,199,.5);transform:rotate(-5deg)}
+.art-house{position:relative;width:58px;height:54px;transform:rotate(5deg)}
+.house-roof{position:absolute;top:0;left:5px;width:48px;height:48px;border-left:7px solid white;border-top:7px solid white;transform:rotate(45deg);border-radius:4px}
+.house-body{position:absolute;bottom:0;left:10px;width:39px;height:35px;background:#fff;border-radius:3px 3px 5px 5px}
+.house-body span{position:absolute;left:7px;top:8px;width:9px;height:10px;border-radius:2px;background:var(--sky-200)}
+.house-body i{position:absolute;right:7px;bottom:0;width:9px;height:19px;background:var(--sky-300);border-radius:5px 5px 0 0}
+.art-bubble{position:absolute;display:grid;place-items:center;background:#fff;color:var(--sky-700);border-radius:13px;box-shadow:var(--shadow-card);font-weight:800}
+.bubble-one{width:35px;height:35px;top:-9px;right:-13px}
+.bubble-two{width:31px;height:31px;bottom:0;left:-14px}
+.art-sparkle{position:absolute;color:var(--sky-500);font-size:1.6rem}
+.sparkle-one{left:25px;top:10px}.sparkle-two{right:27px;bottom:18px}
+.art-caption{position:absolute;bottom:0;font-size:.8rem;color:var(--ink-mute);letter-spacing:.04em}
+.auth-card{width:min(470px,100%);margin:0 auto;background:#fff;border:1px solid var(--sky-100);border-radius:24px;padding:1.7rem 2rem 1.5rem;box-shadow:var(--shadow-card)}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:.4rem;background:var(--sky-50);padding:.35rem;border-radius:13px;margin-bottom:1.8rem}
+.auth-tab{border:0;border-radius:10px;padding:.75rem;background:transparent;color:var(--ink-mute);font:600 .9rem var(--font-body);cursor:pointer}
+.auth-tab.active{background:#fff;color:var(--sky-700);box-shadow:0 3px 12px rgba(2,132,199,.1)}
+.auth-panel h2,.dashboard-panel h2{font:600 1.65rem var(--font-head);color:var(--ink);margin:.35rem 0}
+.auth-subtitle{font-size:.9rem;color:var(--ink-mute);margin-bottom:1.3rem}
+.account-field{display:block;margin:0 0 1rem}
+.account-field>span{display:block;font-size:.83rem;font-weight:600;color:var(--ink-soft);margin-bottom:.4rem}
+.account-field input{width:100%;padding:.85rem 1rem;border:1.5px solid var(--sky-100);border-radius:11px;background:var(--sky-50);font:inherit;font-size:.92rem;color:var(--ink);transition:.2s}
+.account-field input:focus{outline:none;border-color:var(--sky-400);background:#fff;box-shadow:0 0 0 4px rgba(56,189,248,.14)}
+.account-submit{width:100%;justify-content:center;margin-top:.35rem}
+.account-submit span{font-size:1.1rem}
+.auth-switch{text-align:center;font-size:.86rem;color:var(--ink-mute);margin-top:1.25rem}
+.auth-switch button{border:0;background:none;color:var(--sky-700);font:inherit;font-weight:600;cursor:pointer}
+.privacy-note{text-align:center;font-size:.75rem;color:var(--ink-mute);margin-top:1.3rem}
+.form-feedback{min-height:1.1rem;font-size:.82rem;color:#b91c1c;margin:.3rem 0}
+.form-feedback.success{color:#047857}
+.dashboard{padding-top:1rem}
+.dashboard-top{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.dashboard-top h1{margin:.45rem 0}
+.dashboard-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.5rem 0 2rem}
+.dashboard-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-bottom:1.5rem}
+.dashboard-stat,.dashboard-panel{background:#fff;border:1px solid var(--sky-100);border-radius:18px;padding:1.4rem;box-shadow:0 10px 30px -20px rgba(2,132,199,.2)}
+.stat-label{display:block;color:var(--ink-mute);font-size:.83rem;font-weight:600}
+.dashboard-stat strong{display:block;font:700 2rem var(--font-head);color:var(--sky-700);margin:.3rem 0}
+.dashboard-stat small{color:var(--ink-mute);font-size:.78rem}
+.dashboard-panel{margin-bottom:1.2rem;padding:1.6rem}
+.panel-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.booking-table-wrap{overflow-x:auto}
+.booking-table{width:100%;border-collapse:collapse;text-align:left;font-size:.88rem}
+.booking-table th{font-size:.78rem;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-mute);background:var(--sky-50)}
+.booking-table th,.booking-table td{padding:.9rem .8rem;border-bottom:1px solid var(--sky-100);white-space:nowrap}
+.booking-table td{color:var(--ink-soft)}
+.booking-status{display:inline-block;padding:.25rem .65rem;border-radius:999px;background:var(--sky-50);color:var(--sky-700);font-size:.75rem;font-weight:700}
+.empty-bookings{text-align:center!important;color:var(--ink-mute)!important;padding:1.7rem!important}
+.dashboard-note{font-size:.8rem;color:var(--ink-mute);margin-top:1rem}
+.profile-panel p{color:var(--ink-mute);margin-top:.4rem}
+.account-footer{text-align:center;border-top:1px solid var(--sky-100);padding:1.2rem;color:var(--ink-mute);font-size:.8rem}
+[hidden]{display:none!important}
+@media(max-width:700px){.account-shell{padding-top:2.2rem}.account-intro{margin-bottom:1.4rem}.account-benefits{display:grid;justify-content:start;width:max-content;max-width:100%;margin:1.3rem auto}.auth-card{padding:1.3rem 1.1rem}.dashboard-stats{grid-template-columns:1fr}.dashboard-top{align-items:flex-start}.dashboard-top>.btn{width:100%;justify-content:center}.dashboard-actions .btn{flex:1;justify-content:center}.booking-table th,.booking-table td{padding:.75rem .6rem}}
+
+
+/* =====================================
+   MOBILE ACCOUNT ALIGNMENT
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .auth-card,
+    .auth-header,
+    .auth-tabs,
+    .auth-panel,
+    .dashboard {
+        text-align: center;
+    }
+
+    .auth-card {
+        margin-left: auto;
+        margin-right: auto;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .auth-panel p,
+    .auth-header p {
+        text-align: center;
+    }
+
+    .auth-panel label {
+        text-align: left;
+    }
+
+    .auth-panel input,
+    .auth-panel select,
+    .auth-panel textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+ 
