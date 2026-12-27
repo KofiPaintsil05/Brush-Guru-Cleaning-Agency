@@ -29,3 +29,4 @@ This starter keeps the public booking flow available to guests. In the backend p
 
 ## Before deployment
 Your existing `main.js` is shared by `index.html` and `contact.html`; it contains a few page-specific element lookups that should be guarded before the next release. We'll safely correct those when integrating the booking API. Also confirm the official business phone number and email before publishing them.
+# Now the backend is in progress now
